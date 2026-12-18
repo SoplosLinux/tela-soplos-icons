@@ -1,5 +1,5 @@
 Package: tela-soplos-icons
-Version: 1.0.0-6
+Version: 1.0.0-7
 Section: x11
 Priority: optional
 Architecture: all
@@ -12,4 +12,4 @@ Description: Tela Soplos icon themes (default, dark and light) for Soplos Linux.
  .
  Based on Tela (https://github.com/vinceliuice/Tela-icon-theme). Soplos
  modifications by Sergi Perich and Simnandez.
- Build date: 2026-11-16
+ Build date: 2026-12-18

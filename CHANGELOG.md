@@ -2,6 +2,12 @@
 
 All notable changes to Tela Soplos Icons are documented in this file.
 
+## [1.0.0-7] - 2026-12-18
+
+### Fixed
+
+- Bluetooth Adapters had no icon in Fuzzel (Soplos Sway): `blueman-device` was only among the icons of devices. It is now also among the icons of applications, as a link to `bluetooth`.
+
 ## [1.0.0-6] - 2026-11-16
 
 ### Fixed
